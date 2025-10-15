@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: peachpuff;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container { 
+    background-color: gray;
+    width: 400px;
+    min-height: 350px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 20px;
+    overflow: hidden;
+}
+
+.container p {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.container input {
+    width: 80%;
+    height: 35px;
+    border-radius: 10px;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+.container button {
+    width: 60%;
+    height: 35px;
+    border-radius: 5px;
+    background-color: lightblue;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* QR code image styling */
+#qr-container img {
+    width: 200px;
+    height: 200px;
+    border: 2px solid white;
+    border-radius: 10px;
+    margin: 10px 0; /* space between input and button */
+}
